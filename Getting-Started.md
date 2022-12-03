@@ -46,12 +46,12 @@ git clone https://github.com/rudrakshi99/Farmer-Call-Center.git
 ````
 > This makes a local copy of the repository in your machine.
 
-Once you have cloned the Jan-Dhan-Darshak repository in GitHub, move to that folder first using the change directory command.
+Once you have cloned the Farmer-Call-Center repository in GitHub, move to that folder first using the change directory command.
 
 This will change the directory to a folder
 
 ````
-cd Jan-Dhan-Darshak
+cd Farmer-Call-Center
 ````
 Move to this folder for all other commands.
 
