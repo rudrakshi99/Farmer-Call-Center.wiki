@@ -74,4 +74,75 @@ $ npm i
 ```
 $ npm start
 ```
+# Backend Installation 
 
+### Requirements :scroll: 
+1. [Python](https://www.python.org/downloads/)
+1. [pip](https://pip.pypa.io/en/stable/installation/)
+
+## Installation Steps :walking:
+
+### 1. Fork, clone locally & create a branch :fork_and_knife:
+
+Fork [Jan Dhan Darshak Backend](https://github.com/rudrakshi99/Farmer-Call-Center.git) repository and clone at your local 
+
+- Fork and Clone the repo using
+```
+$ git clone https://github.com/rudrakshi99/Farmer-Call-Center.git
+```
+- Change Branch to `backend` using 
+```
+$ git checkout backend
+```
+### 2. Setting Environment First Time :seedling: 
+
+#### Creating [Virtual Environment](https://docs.python.org/3/library/venv.html) 
+
+A virtual environment is a tool that helps keep dependencies required and the project isolated. If you wish to install a new library and write
+```
+pip install name_of_library
+``` 
+on the terminal without activating an environment, all the packages will be installed globally which is not a good practice if you’re working with different projects on your computer.
+
+If this sounds a bit complicated, don’t worry so much because a virtual environment is just a directory that will contain all the necessary files for our project to run.
+
+**Installing venv (required once)**
+
+**Windows**
+```
+py -m pip install --user virtualenv
+py -m venv env
+```
+**Linux**
+```
+python3 -m pip install --user virtualenv
+python3 -m venv env
+```
+
+You have to start virtual environment everytime you start new terminal -
+
+**Windows**
+
+Using gitbash
+```
+. env/Scripts/activate
+```
+Using Powershell
+```
+. env\Scripts\activate
+```
+**Linux**
+```
+source env/bin/activate
+```
+
+### 3. Installing Requirements :receipt: 
+
+**Windows**
+```
+pip install -r requirements.txt
+```
+**Linux**
+```
+pip install -r requirements.txt
+```
