@@ -84,7 +84,7 @@ $ npm start
 
 ### 1. Fork, clone locally & create a branch :fork_and_knife:
 
-Fork [Jan Dhan Darshak Backend](https://github.com/rudrakshi99/Farmer-Call-Center.git) repository and clone at your local 
+Fork [Farmer Call Center Backend](https://github.com/rudrakshi99/Farmer-Call-Center.git) repository and clone at your local 
 
 - Fork and Clone the repo using
 ```
