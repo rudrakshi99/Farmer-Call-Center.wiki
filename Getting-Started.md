@@ -146,3 +146,17 @@ pip install -r requirements.txt
 ```
 pip install -r requirements.txt
 ```
+### 4. Starting Development Server :+1: 
+**Windows**
+```
+py app.py
+```
+**Linux**
+```
+python3 app.py
+``` 
+
+### 8. Leaving the virtual environment :ghost: 
+```
+deactivate
+```
