@@ -1,4 +1,5 @@
 # UNESCO India Africa Hackathon
+<p align="center"><img src="https://user-images.githubusercontent.com/55245862/205508044-e43024b4-3c92-4ab9-9f6b-e3c6038205a6.jpg" height="300" width="400"></p>
 
 [UNESCO India Africa Hackathon](https://uia.mic.gov.in/) or UIA is an annual 36 hours event that brings together students, educators, teachers, and the research community of India and its African partners to tackle the common challenges faced by their countries and serves as a facilitator for cultural amalgamation.
 
