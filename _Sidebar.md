@@ -9,3 +9,6 @@
 * [Frontend Config](https://github.com/rudrakshi99/Farmer-Call-Center/wiki/Adding-a-new-requirement#frontend-config)
 * [Backend Config](https://github.com/rudrakshi99/Farmer-Call-Center/wiki/Adding-a-new-requirement#backend-config)
 
+
+# UNESCO India-Africa Hackathon 2022 Journey
+* [Team Geeks_on_Fire UIA Journey](https://github.com/rudrakshi99/Farmer-Call-Center/wiki/UIA-Journey)
